@@ -1,6 +1,6 @@
 Summary:	Volume control for Pulseaudio sound server for Linux, Qt port
 Name:		pavucontrol-qt
-Version:	2.4.0
+Version:	2.5.1
 Release:	1
 License:	GPLv2+
 Group:		Sound
